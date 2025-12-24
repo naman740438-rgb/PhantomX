@@ -1,0 +1,6 @@
+discord.py>=2.3.2
+python-dotenv>=1.0.0
+selenium>=4.11.2
+webdriver-manager>=4.0.0
+selenium-stealth>=1.0.6
+PyQt6>=6.4.0
